@@ -16,7 +16,7 @@ set(CMAKE_RUNTIME_OUTPUT_DIRECTORY ${CMAKE_BINARY_DIR}/bin)
 
 # Esia: its libraries, backends and glass_window's frame for the demo
 set(CIPHER_ESIA_DIR "${CMAKE_CURRENT_SOURCE_DIR}/../Esia" CACHE PATH "Esia's source tree (missing: fetched from GitHub)")
-set(CIPHER_ESIA_TAG d59a9c13c1e086d903725b48a0aa7326d1e0d001 CACHE STRING "The Esia commit fetched when there is no tree")
+set(CIPHER_ESIA_TAG 05ef06020017e73c61325842f24b640223d66a98 CACHE STRING "The Esia commit fetched when there is no tree")
 set(ESIA_BUILD_EXAMPLES ON CACHE BOOL "glass_window's frame (glass_app) for the demo" FORCE)
 set(ESIA_INSTALL OFF CACHE BOOL "" FORCE)
 set(BUILD_TESTING OFF CACHE BOOL "" FORCE)
